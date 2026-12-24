@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "com.eliteaiempire/bugclass",
+  "title": "BugClass",
+  "description": "Static checks for silent-failure bugs in AI-written code: read plans and detector list.",
+  "version": "1.0.0",
+  "websiteUrl": "https://bugclass.eliteaiempire.com/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bugclass.eliteaiempire.com/mcp"
+    }
+  ]
+}
